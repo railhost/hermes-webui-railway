@@ -7,11 +7,11 @@
 #
 # Versions are pinned so every deploy is reproducible. The update workflow
 # (.github/workflows/update.yml) bumps them after a smoke test passes.
-ARG HERMES_AGENT_TAG=v1.1.0
-ARG HERMES_AGENT_DIGEST=sha256:33935c28e77a282086c6e976adb9887221b846fa7f8ef775a93b8b5d47f0c84e
+ARG HERMES_AGENT_TAG=v1.1.1
+ARG HERMES_AGENT_DIGEST=sha256:ddd4943cdf27b97202d3d045490bc4413cddfffd7d91ba7b04f06964b977ec6f
 FROM nousresearch/hermes-agent:${HERMES_AGENT_TAG}@${HERMES_AGENT_DIGEST}
 
-ARG HERMES_AGENT_VERSION=v1.1.0
+ARG HERMES_AGENT_VERSION=v1.1.1
 ARG HERMES_WEBUI_VERSION=exp-v0.52.802
 ARG HERMES_WEBUI_COMMIT=99d583259159e1f48c957c09200c79bfd59bd5c3
 
